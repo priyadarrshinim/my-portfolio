@@ -1,0 +1,86 @@
+
+.projects-page {
+    padding: 60px 10%;
+    background-color: #f5f8fc;
+    min-height: 85vh;
+}
+
+.projects-page h1 {
+    color: #142d4e;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.projects-intro {
+    color: #555;
+    margin-bottom: 35px;
+}
+
+.project-card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    max-width: 850px;
+}
+
+.project-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.project-heading h2 {
+    color: #1769aa;
+    margin: 0;
+}
+
+.project-status {
+    background: #fff1d6;
+    color: #9a6500;
+    padding: 7px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.project-card h3 {
+    color: #142d4e;
+    margin-top: 25px;
+}
+
+.project-card p,
+.project-card li {
+    color: #555;
+    line-height: 1.7;
+}
+
+.project-card li {
+    margin-bottom: 7px;
+}
+
+.project-tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.project-tech span {
+    background: #e5f1ff;
+    color: #1769aa;
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+@media (max-width: 600px) {
+    .projects-page {
+        padding: 35px 6%;
+    }
+
+    .project-card {
+        padding: 20px;
+    }
+}

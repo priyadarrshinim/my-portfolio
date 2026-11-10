@@ -1,0 +1,82 @@
+
+.about-container {
+    min-height: 85vh;
+    padding: 60px 10%;
+    background-color: #f8fafc;
+}
+
+.about-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.about-heading h1 {
+    font-size: 38px;
+    color: #172554;
+}
+
+.about-heading p {
+    color: #64748b;
+    margin-top: 10px;
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.about-text h2 {
+    font-size: 28px;
+    color: #172554;
+    margin-bottom: 10px;
+}
+
+.about-text h3 {
+    color: #2563eb;
+    margin-bottom: 25px;
+}
+
+.about-text p {
+    color: #475569;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 18px;
+    text-align: justify;
+}
+
+.about-highlights {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.highlight-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+    border-left: 4px solid #2563eb;
+}
+
+.highlight-card h2 {
+    color: #2563eb;
+    font-size: 25px;
+}
+
+.highlight-card p {
+    color: #64748b;
+    margin-top: 8px;
+}
+
+@media (max-width: 768px) {
+    .about-content {
+        grid-template-columns: 1fr;
+    }
+
+    .about-heading h1 {
+        font-size: 30px;
+    }
+}
