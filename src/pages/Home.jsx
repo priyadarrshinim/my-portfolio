@@ -30,9 +30,9 @@ function Home() {
 
         <div className="hero-text">
 
-          <h1>
+          
             <b>PRIYADARRSHINI M</b>
-          </h1>
+          
 
           <h4>THE CREATIVE ENGINEER</h4>
 
