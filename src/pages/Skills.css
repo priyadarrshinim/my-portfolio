@@ -1,0 +1,378 @@
+
+/* =====================================
+   TECHNICAL SKILLS - THE CREATIVE ENGINEER
+===================================== */
+
+.skills-container {
+    min-height: 100vh;
+    padding: 110px 5% 80px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow: hidden;
+    background: var(--bg);
+    color: var(--text);
+    box-sizing: border-box;
+}
+
+/* Heading */
+.skills-heading h1 {
+  padding: 0 9%;
+    margin-bottom: 55px;
+    color:#60459a
+}
+
+.portfolio.light .skills-heading h1 {
+    color: #172033;
+}
+.skills-heading {
+    text-align: center;
+     font-size: 50px;
+      letter-spacing: 5px;
+    font-weight: 700;
+    margin-bottom: 55px;
+    color:#a78bfa
+}
+
+.skills-eyebrow {
+    color: var(--accent);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.skills-heading h1 {
+    font-size: clamp(36px, 5vw, 60px);
+    margin: 15px 0;
+    letter-spacing: -2px;
+}
+
+.skills-heading p {
+    color: var(--text-secondary);
+    font-size: 15px;
+}
+
+/* Wheel */
+
+.skills-wheel {
+    position: relative;
+    width: min(680px, 85vw);
+    aspect-ratio: 1;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    isolation: isolate;
+    animation: wheelReveal 1.2s ease both;
+}
+
+/* Outer Circle */
+
+.wheel-outer-ring {
+    position: absolute;
+    inset: 2%;
+    border: 1px solid rgba(167, 139, 250, 0.5);
+    border-radius: 50%;
+    box-shadow:
+        0 0 25px rgba(139, 92, 246, 0.12),
+        inset 0 0 25px rgba(139, 92, 246, 0.05);
+}
+
+/* Inner Circle */
+
+.wheel-inner-ring {
+    position: absolute;
+    inset: 21%;
+    border: 1px dashed rgba(167, 139, 250, 0.4);
+    border-radius: 50%;
+    animation: orbit 45s linear infinite;
+}
+
+/* Centre */
+
+.wheel-center {
+    width: 34%;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    z-index: 2;
+
+    background: radial-gradient(
+        circle at 35% 30%,
+        #383052,
+        #171326 75%
+    );
+
+    border: 1px solid rgba(167, 139, 250, 0.65);
+
+    box-shadow:
+        0 0 35px rgba(139, 92, 246, 0.2),
+        inset 0 0 25px rgba(167, 139, 250, 0.12);
+}
+
+.wheel-center > span:first-child {
+    font-size: 9px;
+    letter-spacing: 3px;
+    color: #c4b5fd;
+}
+
+.wheel-center h2 {
+    font-size: clamp(17px, 2.5vw, 27px);
+    line-height: 1.15;
+    margin: 12px 0;
+    color: #fff;
+    letter-spacing: -1px;
+}
+
+.center-line {
+    width: 35px;
+    height: 2px;
+    background: #a78bfa;
+    margin-bottom: 10px;
+}
+
+.wheel-center small {
+    font-size: 7px;
+    letter-spacing: 1.5px;
+    color: #c4b5fd;
+}
+
+/* Technology Nodes */
+
+.technology-node {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    z-index: 4;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 7px;
+    width: 75px;
+    cursor: default;
+}
+
+.technology-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: var(--surface);
+    border: 1px solid rgba(167, 139, 250, 0.3);
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+
+    transition: all 0.35s ease;
+}
+
+.technology-icon img {
+    width: 29px;
+    height: 29px;
+    object-fit: contain;
+}
+
+.technology-name {
+    font-size: 10px;
+    color: var(--text);
+    font-weight: 600;
+    text-align: center;
+    white-space: nowrap;
+    transition: color 0.3s ease;
+}
+
+.technology-node:hover .technology-icon {
+    transform: translateY(-7px) scale(1.12);
+    border-color: #a78bfa;
+    box-shadow: 0 0 25px rgba(139, 92, 246, 0.35);
+}
+
+.technology-node:hover .technology-name {
+    color: #a78bfa;
+}
+
+/* Category Labels */
+
+.category-label {
+    position: absolute;
+    z-index: 5;
+    color: #c4b5fd;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    white-space: nowrap;
+}
+
+.category-0 {
+    top: 3%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.category-1 {
+    top: 50%;
+    right: 2%;
+    transform: translateY(-50%);
+}
+
+.category-2 {
+    bottom: 3%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.category-3 {
+    top: 50%;
+    left: 2%;
+    transform: translateY(-50%);
+}
+.category-number {
+    font-size: 9px;
+    color: #a78bfa;
+    opacity: 0.8;
+}
+
+/* Animations */
+
+@keyframes wheelReveal {
+    from {
+        opacity: 0;
+        transform: scale(0.85);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes orbit {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Light Theme */
+
+.portfolio.light .wheel-center {
+    background: radial-gradient(
+        circle at 35% 30%,
+        #e9e1ff,
+        #d9ccf8
+    );
+}
+
+.portfolio.light .wheel-center h2 {
+    color: #211936;
+}
+
+.portfolio.light .wheel-center small,
+.portfolio.light .wheel-center > span:first-child {
+    color: #60459a;
+}
+
+.portfolio.light .technology-icon {
+    background: #fff;
+    box-shadow: 0 5px 20px rgba(40, 25, 75, 0.08);
+}
+
+.portfolio.light .technology-name {
+    color: #302443;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+
+    .skills-container {
+        padding: 100px 12px 60px;
+    }
+
+    .skills-heading {
+        margin-bottom: 35px;
+    }
+
+    .skills-wheel {
+    width: min(760px, 88vw);
+    margin: 0 auto;
+}
+
+    .technology-node {
+        width: 55px;
+        gap: 4px;
+    }
+
+    .technology-icon {
+        width: 39px;
+        height: 39px;
+        border-radius: 12px;
+    }
+
+    .technology-icon img {
+        width: 23px;
+        height: 23px;
+    }
+
+    .technology-name {
+        font-size: 8px;
+    }
+
+    .category-label {
+        font-size: 8px;
+        max-width: 90px;
+        gap: 3px;
+    }
+
+    .category-number {
+        font-size: 7px;
+    }
+
+    .category-1 {
+        right: -2%;
+    }
+
+    .category-3 {
+        left: -2%;
+    }
+
+    .wheel-center {
+        width: 37%;
+    }
+
+    .wheel-center h2 {
+        font-size: 16px;
+    }
+
+    .wheel-center > span:first-child {
+        font-size: 7px;
+        letter-spacing: 1px;
+    }
+
+    .wheel-center small {
+        font-size: 5px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .skills-wheel,
+    .wheel-inner-ring {
+        animation: none;
+    }
+
+    .technology-icon {
+        transition: none;
+    }
+}
