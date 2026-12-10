@@ -41,7 +41,7 @@ function App() {
 
           <a href="#contact">Contact</a>
 
-          <a href="#resume">Resume</a>
+        
 
           {/* Resume PDF Link */}
           <a

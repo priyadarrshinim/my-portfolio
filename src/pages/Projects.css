@@ -86,10 +86,15 @@
 
 .postcard-track {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 25px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
     width: 100%;
-    animation: none;
+}
+
+@media (max-width: 768px) {
+    .postcard-track {
+        grid-template-columns: 1fr;
+    }
 }
 
 .project-postcard {
@@ -377,4 +382,49 @@
     .postcard-description {
         font-size: 11px;
     }
+}
+
+
+/* Full-width project layout */
+.projects-gallery {
+    width: 100%;
+    max-width: none;
+    padding: 0 5%;
+    box-sizing: border-box;
+}
+
+.postcard-window {
+    width: 100%;
+    max-width: none;
+    overflow: visible;
+}
+
+.postcard-track {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    width: 100%;
+}
+
+.project-postcard {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+/* Mobile layout */
+@media (max-width: 768px) {
+    .postcard-track {
+        grid-template-columns: 1fr;
+    }
+}
+
+.postcard-description {
+    width: 100%;
+    max-width: 95%;
+    margin: 15px auto 22px;
+    text-align: center;
+    line-height: 1.8;
+    font-size: 14px;
+    box-sizing: border-box;
 }

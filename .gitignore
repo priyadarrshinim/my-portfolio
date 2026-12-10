@@ -1,24 +1,36 @@
-# Logs
-logs
-*.log
+# Dependencies
+node_modules/
+
+# Production build
+dist/
+build/
+
+# Environment variables and API keys
+.env
+.env.*
+!.env.example
+
+# Debug logs
 npm-debug.log*
 yarn-debug.log*
-yarn-error.log*
 pnpm-debug.log*
-lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
-*.local
-
-# Editor directories and files
+# Editor directories
 .vscode/*
 !.vscode/extensions.json
-.idea
+.idea/
+
+# Operating system
 .DS_Store
+Thumbs.db
+
+# IDE files
 *.suo
 *.ntvs*
 *.njsproj
 *.sln
-*.sw?
+*.sw?git 
+
+# Unwanted local files
+public/New Microsoft Word Document.docx
+src/pages/practice/git status
